@@ -85,7 +85,7 @@ const ROTEIROS = {
     ],
     lei: [
       "O plano só pode negar com base no contrato e nas regras da ANS, e toda negativa deve ser informada por escrito, com o motivo (Resolução Normativa ANS 623/2024).",
-      "O que está no rol da ANS é de cobertura obrigatória conforme o tipo de plano. Tratamento fora do rol pode ter de ser coberto quando houver comprovação científica de eficácia ou recomendação de órgão técnico (Lei 9.656/1998, art. 10, §13, incluído pela Lei 14.454/2022).",
+      "O que está no rol da ANS é de cobertura obrigatória conforme o tipo de plano. Fora do rol, a cobertura é excepcional: a Lei 9.656/1998, art. 10, §13 (Lei 14.454/2022), lida conforme a decisão do STF na ADI 7.265, exige requisitos cumulativos, como prescrição por profissional habilitado, falta de alternativa no rol, evidência científica robusta e registro na Anvisa.",
       "Em urgência e emergência, o atendimento é obrigatório e a carência máxima é de 24 horas (Lei 9.656/1998, arts. 12, V, “c”, e 35-C).",
     ],
     juris: [
@@ -131,7 +131,7 @@ const ROTEIROS = {
       { q: "O uso indicado pelo médico é o que está na bula?", a: ["Sim", "Não (uso fora da bula)", "Não sei"] },
     ],
     lei: [
-      "Planos: devem cobrir o que está no rol da ANS; fora do rol, a cobertura depende dos critérios da Lei 9.656/1998, art. 10, §13 (Lei 14.454/2022).",
+      "Planos: devem cobrir o que está no rol da ANS; fora do rol, a cobertura é excepcional e depende dos critérios cumulativos da Lei 9.656/1998, art. 10, §13, conforme a ADI 7.265 do STF.",
       "SUS: fornece os medicamentos incorporados às listas oficiais; fora delas, o pedido precisa seguir os requisitos fixados pelo STF.",
     ],
     juris: [
