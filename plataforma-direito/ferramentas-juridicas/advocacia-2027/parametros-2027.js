@@ -65,7 +65,7 @@
         conferir: "Limite de 2027 e a página do guia que exclui a advocacia.",
       },
       pf2026: { nome: "Tributos da pessoa física em 2026 (base de comparação)", status: "pendente", motivo: "Falta modelar IRPF, INSS e ISS de 2026 e conferir se houve recolhimento efetivo de CBS e IBS na fase de teste." },
-      irpf: { nome: "Imposto de Renda da pessoa física", status: "pendente", motivo: "Tabela de 2027, livro-caixa e regras da Lei n.º 15.270/2025 a conferir." },
+      irpf: { nome: "Imposto de Renda da pessoa física", status: "pendente", motivo: "Tabelas de 2026 e 2027, livro-caixa e regras da Lei n.º 15.270/2025 a conferir." },
       inss: { nome: "Contribuição previdenciária do titular", status: "pendente", motivo: "Teto e alíquotas de 2027 a conferir." },
       cppPatronal: { nome: "Contribuição patronal sobre o pró-labore", status: "pendente", motivo: "O Anexo IV não inclui a contribuição patronal; parâmetros de 2027 a conferir." },
       iss: { nome: "ISS", status: "depende-municipio", motivo: "Alíquota e forma de cobrança (fixa por profissional ou sobre o faturamento) variam por município." },

@@ -78,7 +78,7 @@
     const total = MOSTRAR_VALORES ? `
       <div class="total"><span>Total parcial por mês</span><b>${brl(c.totalParcialMensal)}</b></div>
       <div class="total sec"><span>Total parcial por ano</span><b>${brl(c.totalParcialAnual)}</b></div>
-      <div class="total sec"><span>Renda líquida parcial por mês</span><b>${brl(c.rendaLiquidaParcialMensal)}</b></div>
+      ${c.totalParcialMensal > 0 ? `<div class="total sec"><span>Renda líquida parcial por mês</span><b>${brl(c.rendaLiquidaParcialMensal)}</b></div>` : ""}
       ${c.pendentes ? `<p class="falta">Faltam ${c.pendentes} ${c.pendentes === 1 ? "item" : "itens"} neste cenário. O total ainda não é a carga tributária completa.</p>` : ""}` : "";
     return `<article class="cenario${c.elegivel === false ? " fora" : ""}"><h4>${esc(c.nome)}</h4><p class="resumo">${esc(c.resumo)}</p><ul>${linhas}</ul>${total}</article>`;
   }
