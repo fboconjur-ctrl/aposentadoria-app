@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advocacia 2027 — Simulador tributário · Plataforma do Direito</title>
+<meta name="description" content="Pessoa física ou sociedade unipessoal? Veja como a reforma tributária muda a advocacia em 2027 e compare os regimes de tributação. Simulador em validação.">
+<meta name="theme-color" content="#5f7d6b">
+<link rel="canonical" href="https://plataformadodireito.com.br/plataforma-direito/ferramentas-juridicas/advocacia-2027/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Plataforma do Direito">
+<meta property="og:title" content="Advocacia 2027 — Simulador tributário">
+<meta property="og:description" content="Pessoa física ou sociedade unipessoal? Compare os regimes de tributação da advocacia depois da reforma tributária.">
+<meta property="og:url" content="https://plataformadodireito.com.br/plataforma-direito/ferramentas-juridicas/advocacia-2027/"><meta property="og:image" content="https://plataformadodireito.com.br/compartilhar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/plataforma-direito/landing.css">
+<link rel="stylesheet" href="/plataforma-direito/ferramentas-juridicas/ferramentas.css">
+</head>
+<body>
+
+<header class="nav"><div class="w">
+  <a class="marca" href="/plataforma-direito/"><i>§</i>Plataforma do Direito</a>
+  <nav><a href="/plataforma-direito/ferramentas-juridicas/">Ferramentas jurídicas</a><a href="#entenda">O que muda</a><a href="#simular" class="cta-topo">Simular</a></nav>
+</div></header>
+
+<section class="hero hero-ferr"><div class="w">
+  <div>
+    <p class="trilha"><a href="/plataforma-direito/ferramentas-juridicas/">Ferramentas jurídicas</a> / Planejamento tributário</p>
+    <p class="eyebrow">Advocacia 2027 · Simulador tributário</p>
+    <h1>Pessoa física ou <em>sociedade unipessoal</em>?</h1>
+    <p class="sub">Veja como a reforma tributária muda a advocacia a partir de 2027 e compare os regimes de tributação disponíveis para quem advoga.</p>
+    <div class="acoes"><a href="#simular" class="btn btn-ouro">Simular minha situação</a><a href="#entenda" class="btn btn-vidro">Entender o que muda</a></div>
+  </div>
+  <aside class="painel">
+    <h3>O que você vai descobrir</h3>
+    <ul class="lista-limpa">
+      <li><b>CNPJ cadastral</b><span>Se a nova inscrição alcança o seu jeito de advogar.</span></li>
+      <li><b>Carga em cada regime</b><span>Pessoa física e sociedade unipessoal, lado a lado.</span></li>
+      <li><b>Renda líquida estimada</b><span>O que sobra depois de tributos e custos.</span></li>
+      <li><b>Fundamento de cada cálculo</b><span>A norma por trás de cada número.</span></li>
+    </ul>
+    <p class="selo-validacao">Ferramenta em validação: os cálculos estão sendo conferidos nas normas originais.</p>
+  </aside>
+</div></section>
+
+<section class="s" id="simular"><div class="w">
+  <div class="cab"><p class="eyebrow">Simule</p><h2>Três etapas, poucos minutos</h2><p>Nada do que você digita é salvo ou enviado. A simulação roda no seu próprio aparelho.</p></div>
+
+  <div class="sim" id="sim">
+    <ol class="etapas" aria-label="Etapas do simulador">
+      <li data-etapa="1" class="atual"><span>1</span><div><b>Seu perfil profissional</b><small>Faturamento, despesas e clientes</small></div></li>
+      <li data-etapa="2"><span>2</span><div><b>Sua situação tributária</b><small>Forma de atuação, previdência e município</small></div></li>
+      <li data-etapa="3"><span>3</span><div><b>Resultado comparativo</b><small>Cinco cenários lado a lado</small></div></li>
+    </ol>
+
+    <form id="form-sim" class="sim-corpo" novalidate>
+      <fieldset data-passo="1">
+        <legend>Etapa 1 de 3 · Seu perfil profissional</legend>
+        <div class="duas">
+          <label>Faturamento médio mensal (R$)<input name="faturamentoMensal" inputmode="decimal" placeholder="10.000" required><small>Tudo o que você recebe pela advocacia, em média, por mês.</small></label>
+          <label>Despesas profissionais mensais (R$)<input name="despesasMensais" inputmode="decimal" placeholder="1.500"><small>Aluguel, sistemas, deslocamento, anuidade e outros custos do escritório.</small></label>
+        </div>
+        <div class="duas">
+          <label>Município de atuação<input name="municipio" autocomplete="address-level2" placeholder="João Pessoa"></label>
+          <label>Estado<select name="uf"><option value="">Selecione</option></select></label>
+        </div>
+        <div class="grupo" role="radiogroup" aria-label="Perfil predominante dos clientes">
+          <span class="rotulo">Perfil predominante dos clientes</span>
+          <label class="opcao"><input type="radio" name="clientes" value="pf" checked> Pessoas físicas</label>
+          <label class="opcao"><input type="radio" name="clientes" value="pj"> Pessoas jurídicas</label>
+          <label class="opcao"><input type="radio" name="clientes" value="ambos"> Ambos</label>
+        </div>
+        <label>Quanto do faturamento vem de honorários de sucumbência, em média por mês (R$)<input name="sucumbenciaMensal" inputmode="decimal" placeholder="0"><small>O restante é tratado como honorários contratuais.</small></label>
+        <p class="erro" id="erro-1" hidden>Informe o seu faturamento médio mensal para continuar.</p>
+        <div class="botoes"><span></span><button type="button" class="btn btn-ouro" data-ir="2">Continuar</button></div>
+      </fieldset>
+
+      <fieldset data-passo="2" hidden>
+        <legend>Etapa 2 de 3 · Sua situação tributária</legend>
+        <label>Como você exerce a advocacia hoje
+          <select name="forma">
+            <option value="autonomo">Por conta própria, como pessoa física</option>
+            <option value="sociedade">Só por meio de sociedade de advocacia</option>
+            <option value="empregado">Só como empregado(a)</option>
+            <option value="misto">Empregado(a) e também por conta própria</option>
+          </select>
+        </label>
+        <div class="duas">
+          <label>Contribuição ao INSS por mês (R$)<input name="inssMensal" inputmode="decimal" placeholder="0"><small>O que você paga hoje como autônomo, se paga.</small></label>
+          <label>Outros rendimentos mensais (R$)<input name="outrosRendimentosMensais" inputmode="decimal" placeholder="0"><small>Salário, aposentadoria, aluguéis e outros.</small></label>
+        </div>
+        <div class="duas">
+          <label>Pró-labore pretendido na sociedade (R$)<input name="proLaboreMensal" inputmode="decimal" placeholder="0"><small>Quanto você retiraria por mês como sócio(a).</small></label>
+          <label>Custo de contabilidade mensal (R$)<input name="contabilidadeMensal" inputmode="decimal" placeholder="0"><small>Para manter a sociedade.</small></label>
+        </div>
+        <div class="duas">
+          <label>ISS do seu município: alíquota (%)<input name="issAliquota" inputmode="decimal" placeholder="Se souber"><small>Para cobrança sobre o faturamento.</small></label>
+          <label>ou ISS fixo por ano (R$)<input name="issFixoAnual" inputmode="decimal" placeholder="Se souber"><small>Muitos municípios cobram um valor fixo do profissional autônomo.</small></label>
+        </div>
+        <div class="botoes"><button type="button" class="btn btn-vidro" data-ir="1">Voltar</button><button type="submit" class="btn btn-ouro">Comparar regimes</button></div>
+      </fieldset>
+
+      <section data-passo="3" hidden aria-live="polite">
+        <h3 class="titulo-res">Etapa 3 de 3 · Resultado comparativo</h3>
+        <div id="resultado"></div>
+        <div class="botoes"><button type="button" class="btn btn-vidro" data-ir="2">Ajustar dados</button><button type="button" class="btn btn-vidro" data-ir="1" data-limpar>Nova simulação</button></div>
+      </section>
+    </form>
+  </div>
+</div></section>
+
+<section class="s faixa" id="entenda"><div class="w">
+  <div class="cab"><p class="eyebrow">O que muda</p><h2>Três perguntas que todo advogado está fazendo</h2><p>O simulador foi pensado para responder, com números, às dúvidas que a reforma tributária trouxe para a advocacia.</p></div>
+  <div class="tres">
+    <article><span class="num">01</span><h3>Vou precisar de CNPJ em 2027?</h3><p>A reforma cria uma inscrição cadastral para quem exerce atividade econômica como pessoa física e passa a ser contribuinte do IBS e da CBS. Ela não é o mesmo que abrir uma sociedade.</p></article>
+    <article><span class="num">02</span><h3>Quanto vou pagar de imposto?</h3><p>Além do Imposto de Renda, do ISS e do INSS, a advocacia autônoma passa a ter IBS e CBS sobre os serviços, com redução prevista para a profissão.</p></article>
+    <article><span class="num">03</span><h3>Compensa abrir uma sociedade?</h3><p>Depende do faturamento, das despesas, dos clientes e do pró-labore. Por isso o simulador compara cinco cenários lado a lado.</p></article>
+  </div>
+  <p class="nota-legal">As informações desta página têm caráter informativo e não substituem a análise do caso concreto. O simulador está em validação e não apresenta resultados definitivos.</p>
+</div></section>
+
+<footer><div class="w"><span>© <span id="ano"></span> Plataforma do Direito</span><span><a href="/plataforma-direito/">Página inicial</a><a href="/plataforma-direito/ferramentas-juridicas/">Ferramentas jurídicas</a><a href="/plataforma-direito/privacidade/">Privacidade</a></span></div></footer>
+
+<script src="/plataforma-direito/ferramentas-juridicas/advocacia-2027/parametros-2027.js"></script>
+<script src="/plataforma-direito/ferramentas-juridicas/advocacia-2027/motor.js"></script>
+<script src="/plataforma-direito/ferramentas-juridicas/advocacia-2027/simulador.js"></script>
+</body>
+</html>

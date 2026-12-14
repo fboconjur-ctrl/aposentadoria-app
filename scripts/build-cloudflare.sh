@@ -28,6 +28,8 @@ cat > "$DIST/_redirects" <<'EOF'
 /painel          /plataforma-direito/escritorio/   301
 /cliente         /plataforma-direito/minha-area/   301
 /simulador/*     /aposentadoria-app/:splat     200
+/ferramentas     /plataforma-direito/ferramentas-juridicas/   301
+/ferramentas/*   /plataforma-direito/ferramentas-juridicas/:splat   301
 EOF
 
 cat > "$DIST/_headers" <<'EOF'
