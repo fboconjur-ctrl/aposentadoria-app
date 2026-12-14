@@ -20,6 +20,7 @@ input,select,textarea{border-radius:10px;border-color:var(--line);background:var
 .workflow-strip,.sidebar-note,.tab-button[data-tab="clientsTab"],.next-step,.page-heading{display:none!important}
 .portal-grid{display:block}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.portal-sidebar{position:static}
 .tab-button{width:auto;padding:10px 16px}
 .tab-button small{display:none}
 .tab-button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
