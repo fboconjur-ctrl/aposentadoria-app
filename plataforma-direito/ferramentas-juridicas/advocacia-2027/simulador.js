@@ -108,6 +108,8 @@
     } else if (!P.homologado) {
       h += `<div class="aviso-validacao"><b>Simulação em validação.</b> Os cálculos ainda estão sendo conferidos nas normas originais. Por enquanto, mostramos o que cada cenário vai considerar, sem valores, para que nenhum número provisório oriente a sua decisão.
         <a href="#" class="btn btn-ouro" data-wa>Quero saber quando os cálculos forem liberados</a></div>`;
+    } else if (["cbs2027", "ibs2027"].some((id) => P.regras[id].status !== "homologado")) {
+      h += `<div class="aviso-validacao"><b>Alguns valores ainda estão em validação.</b> Os itens marcados "Em validação" têm um ponto a conferir no texto oficial. A CBS da advocacia aparece com 7,28%; se a lei mandar aplicar a redução de 0,1 ponto depois dos 30%, ela será de 7,25%. A CBS e o IBS são calculados sobre o faturamento, como tributo cobrado à parte e repassado ao cliente.</div>`;
     }
     h += `<p class="perfil-res">Faturamento de <b>${brl(e.faturamentoMensal)}</b> por mês${e.despesasMensais ? `, despesas de <b>${brl(e.despesasMensais)}</b>` : ""}${local ? `, em <b>${esc(local)}</b>` : ""}.</p>`;
     if (MOSTRAR_VALORES) h += `<div class="cnpj"><span class="eyebrow">CNPJ cadastral em 2027</span><p>${esc(r.cnpj.texto)}</p>${chip(P.regras.cnpjCadastral.status)}</div>`;
