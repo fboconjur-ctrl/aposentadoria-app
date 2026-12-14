@@ -66,8 +66,8 @@ const SAUDE_NEGATIVA_FU = {
 FAQ.push(
   { id: "plano-negou", area: "saude", all: [["plano", "operadora", "convênio", "convenio"], ["neg", "recus", "não cobre", "nao cobre", "cobertura"]],
     q: "O plano de saúde pode negar um procedimento pedido pelo médico?",
-    a: ["Pode negar apenas com fundamento no contrato e na regulação da ANS, e precisa informar o motivo por escrito quando você pedir.",
-      "Procedimentos do rol da ANS são de cobertura obrigatória conforme o tipo de plano. Desde a Lei 14.454/2022, tratamentos fora do rol também podem ter de ser cobertos se houver comprovação científica de eficácia ou recomendação de órgão técnico.",
+    a: ["Pode negar apenas com fundamento no contrato e na regulação da ANS, e deve informar a negativa por escrito, com o motivo, mesmo sem pedido seu (RN ANS 623/2024).",
+      "Procedimentos do rol da ANS são de cobertura obrigatória conforme o tipo de plano. Fora do rol, a cobertura é excepcional: desde a Lei 14.454/2022 e a decisão do STF na ADI 7.265, exige, ao mesmo tempo, prescrição do profissional, falta de alternativa no rol, evidências científicas robustas e registro na Anvisa, entre outros requisitos.",
       "Em urgência e emergência, a carência máxima é de 24 horas."],
     sources: [L.l9656, L.l14454, L.ans], next: "Seu plano negou algo? Vamos ver o caminho.", followUp: SAUDE_NEGATIVA_FU },
   { id: "carencia-urgencia", area: "saude", all: [["carência", "carencia"]],
@@ -78,7 +78,7 @@ FAQ.push(
     sources: [["Lei 9.656/1998, art. 12, V", L.l9656[1]], L.ans], next: "Negaram atendimento por carência?", followUp: SAUDE_NEGATIVA_FU },
   { id: "prazo-atendimento", area: "saude", all: [["prazo", "demora", "quanto tempo", "dias"], ["plano", "consulta", "exame", "cirurgia", "atendimento"]],
     q: "Qual o prazo máximo para o plano marcar consulta, exame ou cirurgia?",
-    a: ["A ANS fixa prazos máximos de atendimento. Alguns exemplos: consulta básica (pediatria, clínica médica, ginecologia, cirurgia geral) em até 7 dias úteis; demais especialidades em até 14 dias úteis; exames simples em até 3 dias úteis; alta complexidade e internação eletiva em até 21 dias úteis; urgência e emergência imediatamente.",
+    a: ["A ANS fixa prazos máximos de atendimento. Alguns exemplos: consulta básica (pediatria, clínica médica, ginecologia, cirurgia geral) em até 7 dias úteis; demais especialidades em até 14 dias úteis; exames laboratoriais em até 3 dias úteis; demais exames e terapias ambulatoriais em até 10 dias úteis; alta complexidade e internação eletiva em até 21 dias úteis; urgência e emergência imediatamente.",
       "Se não houver profissional da rede no prazo, a operadora deve garantir o atendimento fora da rede ou reembolsar, conforme as regras da ANS."],
     sources: [["ANS — prazos máximos de atendimento (RN 566/2022)", "https://www.gov.br/ans/pt-br"], L.ans], next: "O plano está descumprindo o prazo?" },
   { id: "reajuste-idade", area: "saude", all: [["reajuste", "aument", "mensalidade"], ["idade", "60", "idos", "faixa"]],
@@ -91,13 +91,13 @@ FAQ.push(
     q: "Como conseguir remédio pelo SUS?",
     a: ["Primeiro veja se o medicamento está na lista oficial (RENAME) ou na lista do seu estado. Se estiver, peça na farmácia do SUS ou na farmácia de alto custo, com receita e laudo.",
       "Se faltar ou for negado, registre o pedido por escrito e guarde a negativa ou o protocolo.",
-      "Medicamento fora da lista pode ser obtido na Justiça em situações específicas definidas pelo STF e pelo STJ: imprescindibilidade comprovada por laudo, ineficácia das alternativas do SUS, registro na Anvisa e incapacidade financeira."],
+      "Medicamento fora da lista só é obtido na Justiça de forma excepcional, com os requisitos cumulativos do STF (Temas 6 e 1.234): registro na Anvisa, negativa administrativa, questionamento da não incorporação, falta de substituto no SUS, evidências científicas robustas, imprescindibilidade clínica e incapacidade de pagar."],
     sources: [["Lei 8.080/1990", "https://www.planalto.gov.br/ccivil_03/leis/l8080.htm"], ["RENAME", "https://www.gov.br/saude/pt-br/composicao/sectics/rename"]], next: "Seu medicamento foi negado?" },
   { id: "tea-terapia", area: "saude", all: [["autismo", "tea", "autista", "tgd"]],
     q: "O plano é obrigado a cobrir terapias para autismo (TEA)?",
     a: ["Sim. A ANS determinou cobertura obrigatória para qualquer método ou técnica indicada pelo médico para transtornos globais do desenvolvimento, como o autismo, sem limite de número de sessões com psicólogos, fonoaudiólogos, terapeutas ocupacionais e fisioterapeutas.",
       "A operadora deve oferecer profissionais habilitados na rede. Se não houver, pode haver direito a reembolso ou atendimento fora da rede."],
-    sources: [["ANS — RN 539/2022", "https://www.gov.br/ans/pt-br"], L.l9656], next: "O plano está negando ou limitando as terapias?", followUp: SAUDE_NEGATIVA_FU },
+    sources: [["ANS — RN 539/2022 e RN 541/2022", "https://www.gov.br/ans/pt-br"], L.l9656], next: "O plano está negando ou limitando as terapias?", followUp: SAUDE_NEGATIVA_FU },
 );
 
 /* ---------------- CONSUMIDOR ---------------- */
@@ -217,7 +217,7 @@ FAQ.push(
   { id: "pad-prescricao", area: "administrativo", all: [["prescri"], ["pad", "disciplinar", "servidor", "punição", "punicao", "advertência", "suspensão", "demissão"]],
     q: "Qual o prazo de prescrição de uma infração disciplinar?",
     a: ["No estatuto federal: 5 anos para infrações puníveis com demissão, cassação ou destituição; 2 anos para suspensão; 180 dias para advertência.",
-      "O prazo conta da data em que a Administração tomou conhecimento do fato. A instauração do PAD interrompe a prescrição, que volta a correr depois de 140 dias, segundo o entendimento do STJ.",
+      "O prazo conta da data em que a autoridade competente para abrir o processo tomou conhecimento do fato. A instauração do PAD interrompe a prescrição, que volta a correr por inteiro depois de 140 dias (STJ, Súmula 635).",
       "Estados e municípios têm estatutos próprios, com prazos que podem ser diferentes."],
     sources: [["Lei 8.112/1990, art. 142", L.l8112[1]]], next: "Quer verificar se o seu caso prescreveu?", followUp: PAD_FU },
   { id: "concurso-vagas", area: "administrativo", all: [["concurso", "aprovad", "nomea", "convoca"]],
@@ -273,7 +273,7 @@ const INVENTARIO_FU = {
 FAQ.push(
   { id: "inventario-cartorio", area: "cartorio", all: [["inventário", "inventario", "herança", "heranca", "partilha"]],
     q: "Como fazer inventário em cartório?",
-    a: ["O inventário pode ser feito por escritura em cartório quando todos os herdeiros são capazes e estão de acordo. Normalmente é bem mais rápido que o judicial.",
+    a: ["O inventário pode ser feito por escritura em cartório quando os herdeiros estão de acordo. Desde a Resolução CNJ 571/2024, isso vale também com herdeiro menor ou incapaz, com manifestação favorável do Ministério Público, e com testamento, depois de autorização judicial. Normalmente é bem mais rápido que o judicial.",
       "A presença de advogado é obrigatória. O imposto estadual (ITCMD) precisa ser recolhido antes da escritura.",
       "O prazo para abrir é de 2 meses do falecimento. O atraso pode gerar multa no ITCMD, conforme a lei do estado."],
     sources: [["CPC, arts. 610 e 611", L.cpc[1]], ["Resolução CNJ 35/2007", "https://atos.cnj.jus.br/atos/detalhar/179"]], next: "Vamos ver se o seu pode ser em cartório?", followUp: INVENTARIO_FU },
@@ -298,7 +298,7 @@ FAQ.push(
   { id: "uniao-estavel", area: "cartorio", all: [["união estável", "uniao estavel", "companheir"]],
     q: "Como formalizar ou desfazer uma união estável em cartório?",
     a: ["A união estável pode ser declarada por escritura pública no Tabelionato de Notas e, se o casal quiser, registrada no Registro Civil. O registro facilita a prova perante terceiros, como INSS e bancos.",
-      "A dissolução consensual também pode ser feita em cartório, com advogado, se não houver filhos menores ou incapazes.",
+      "A dissolução consensual também pode ser feita em cartório, com advogado. Havendo filhos menores ou incapazes, as questões de guarda, convivência e pensão precisam estar resolvidas antes na Justiça (Resolução CNJ 35/2007, com as alterações da Resolução CNJ 571/2024).",
       "Sem contrato escrito, o regime de bens é o da comunhão parcial."],
     sources: [["Código Civil, arts. 1.723 a 1.727", "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"], L.l6015], next: "Quer orientação para o seu caso?" },
 );

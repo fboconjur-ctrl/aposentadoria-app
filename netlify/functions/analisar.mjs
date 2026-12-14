@@ -55,10 +55,25 @@ const FERRAMENTAS = {
 
 const curto = (s, n) => String(s || "").slice(0, n);
 
+// Limite simples de uso por visitante (por endereço IP), para evitar gasto excessivo com a IA.
+// Vale por instância do servidor; o limite firme fica numa regra de "Rate limiting" no painel da Cloudflare.
+const LIMITE = 12, JANELA_MS = 10 * 60 * 1000;
+const usos = new Map();
+function excedeuLimite(ip) {
+  const agora = Date.now();
+  const lista = (usos.get(ip) || []).filter((t) => agora - t < JANELA_MS);
+  if (lista.length >= LIMITE) { usos.set(ip, lista); return true; }
+  lista.push(agora); usos.set(ip, lista);
+  if (usos.size > 5000) usos.clear();
+  return false;
+}
+
 export default async (req) => {
   if (req.method !== "POST") return Response.json({ erro: "Use POST." }, { status: 405 });
   const origem = req.headers.get("origin") || "";
   if (!ORIGENS.some((re) => re.test(origem))) return Response.json({ erro: "Origem não permitida." }, { status: 403 });
+  const ip = req.headers.get("cf-connecting-ip") || req.headers.get("x-nf-client-connection-ip") || req.headers.get("x-forwarded-for") || "anon";
+  if (excedeuLimite(ip)) return Response.json({ erro: "Muitas leituras seguidas. Tente de novo em alguns minutos." }, { status: 429 });
   const chave = process.env.ANTHROPIC_API_KEY;
   if (!chave) return Response.json({ erro: "Análise indisponível." }, { status: 503 });
   let e; try { e = await req.json(); } catch { return Response.json({ erro: "JSON inválido." }, { status: 400 }); }

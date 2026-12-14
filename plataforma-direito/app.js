@@ -174,7 +174,8 @@ function ajudaHtml(termos) {
 // Transparência: quando as fontes foram conferidas, se a advogada já revisou e um canal para apontar erro.
 function seloRevisao(id) {
   const rev = typeof ROTEIROS_REVISADOS !== "undefined" && ROTEIROS_REVISADOS[id];
-  const quando = rev ? `Revisado pela advogada em ${rev.split("-").reverse().join("/")}.` : `Fontes oficiais conferidas em ${typeof ROTEIROS_CONFERIDO !== "undefined" ? ROTEIROS_CONFERIDO : "2026"}. Revisão da advogada em andamento.`;
+  // Selo "Revisado pela advogada" desligado até a revisão dela ser concluída (para reativar, troque false por rev).
+  const quando = false ? `Revisado pela advogada em ${rev.split("-").reverse().join("/")}.` : `Fontes oficiais conferidas em ${typeof ROTEIROS_CONFERIDO !== "undefined" ? ROTEIROS_CONFERIDO : "2026"}. Revisão da advogada em andamento.`;
   return `<p class="selo-rev small">🗓️ ${quando} <a href="#" data-avisar="${esc(id)}">Encontrou algo desatualizado? Avise</a></p>`;
 }
 document.addEventListener("click", (e) => {

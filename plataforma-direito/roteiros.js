@@ -265,7 +265,7 @@ const ROTEIROS = {
       { q: "Há quanto tempo descontam?", a: ["Menos de 1 ano", "1 a 5 anos", "Mais de 5 anos"] },
     ],
     lei: [
-      "O INSS só pode descontar do benefício o que a lei permite, como contribuições, imposto, pensão alimentícia, empréstimo consignado e mensalidades de associações — estas, só com autorização expressa do segurado (Lei 8.213/1991, art. 115).",
+      "O INSS só pode descontar do benefício o que a lei permite, como contribuições, imposto, pensão alimentícia, empréstimo consignado e empréstimo consignado dentro da margem (Lei 8.213/1991, art. 115). Desde a Lei 15.327/2026, descontos de mensalidades de associações e entidades em benefícios do INSS são proibidos, mesmo com autorização.",
       "Valor cobrado indevidamente deve ser devolvido em dobro, salvo engano justificável (Código de Defesa do Consumidor, art. 42, parágrafo único).",
       "O desconto não autorizado também pode gerar indenização por dano moral, conforme o caso.",
     ],
@@ -328,7 +328,7 @@ const ROTEIROS = {
     ],
     lei: [
       "Se o pedido for feito em até 90 dias do óbito, a pensão é paga desde a data do falecimento; depois disso, a partir do pedido (Lei 8.213/1991, art. 74).",
-      "Para cônjuge ou companheiro(a), com menos de 2 anos de união ou menos de 18 contribuições do falecido, a pensão dura 4 meses (salvo morte por acidente ou doença do trabalho) (art. 77, §2º, V).",
+      "Para cônjuge ou companheiro(a), com menos de 2 anos de união ou menos de 18 contribuições do falecido, a pensão dura 4 meses (salvo morte por acidente de qualquer natureza ou por doença profissional ou do trabalho) (art. 77, §§ 2º, V, e 2º-A).",
       "Para óbitos a partir de 1º/01/2021, com 18 contribuições e dois anos de casamento ou união estável, a duração para cônjuge ou companheiro(a) depende da idade: menos de 22 anos, 3 anos; 22 a 27, 6 anos; 28 a 30, 10 anos; 31 a 41, 15 anos; 42 a 44, 20 anos; 45 anos ou mais, vitalícia. Há regras próprias para acidente e para dependente inválido ou com deficiência (Lei 8.213/1991, art. 77; Portaria ME 424/2020).",
       "O valor é de 50% mais 10% por dependente, até 100%, sobre a aposentadoria que a pessoa recebia ou teria direito (EC 103/2019, art. 23).",
       "A união estável precisa de início de prova documental recente, não só testemunhas (Lei 8.213/1991, art. 16, §5º).",
@@ -374,7 +374,7 @@ const ROTEIROS = {
       "As etapas e critérios do concurso devem estar previstos no edital, e as exigências precisam ser compatíveis com o cargo (Constituição, art. 37, I e II).",
     ],
     juris: [
-      "STF, Súmula Vinculante 44: o exame psicotécnico só pode ser exigido se previsto em lei — e, segundo os tribunais, com critérios objetivos e direito a recurso.",
+      "STF, Súmula Vinculante 44: o exame psicotécnico só pode ser exigido se previsto em lei. O STF também exige critérios objetivos e direito a recurso (Tema 338).",
       "STF, Tema 973 (RE 1.058.333): candidata gestante tem direito de remarcar o teste de aptidão física, mesmo sem previsão no edital.",
       "Os tribunais costumam anular eliminações sem motivação, com critérios subjetivos ou que não foram previstos no edital.",
     ],
@@ -434,7 +434,7 @@ const ROTEIROS = {
   },
 
   "multa-transito": {
-    acolhe: "Multa e suspensão da CNH têm várias etapas de defesa — e erros de prazo e de notificação anulam muitas autuações.",
+    acolhe: "Multa e suspensão da CNH têm várias etapas de defesa — e erros de prazo e de notificação podem levar à anulação da autuação.",
     perguntas: [
       { q: "O que você recebeu?", a: ["Notificação de autuação", "Notificação de penalidade (multa)", "Processo de suspensão ou cassação da CNH", "Não sei"] },
       { q: "Quando recebeu?", a: ["Há menos de 30 dias", "Há mais de 30 dias"] },
@@ -492,7 +492,7 @@ const ROTEIROS = {
     lei: [
       "A Lei do Superendividamento (Lei 14.181/2021) incluiu no Código de Defesa do Consumidor a possibilidade de reunir as dívidas de consumo num plano de pagamento de até 5 anos, preservando o mínimo existencial (CDC, arts. 104-A a 104-C).",
       "O processo começa com uma audiência de conciliação com todos os credores; se não houver acordo, o juiz pode impor um plano (CDC, arts. 104-A e 104-B).",
-      "Ficam de fora: dívidas com garantia real (como financiamento imobiliário), crédito rural, impostos, pensão alimentícia e dívidas contraídas de má-fé (CDC, art. 104-A, §1º).",
+      "Ficam de fora: dívidas contraídas de má-fé, dívidas com garantia real, financiamento imobiliário e crédito rural (CDC, art. 104-A, §1º). Impostos e pensão alimentícia também não entram, porque não são dívidas de consumo.",
       "Se o credor faltar à audiência sem justificativa, a cobrança daquela dívida fica suspensa e param de correr os encargos do atraso (CDC, art. 104-A, §2º).",
     ],
     juris: [
@@ -621,7 +621,7 @@ const ROTEIROS = {
     divergencia: ["Se a cobrança de dívida prescrita em plataformas de negociação (ex.: Serasa Limpa Nome) é permitida: os tribunais ainda decidem de formas diferentes."],
     prazos: ["Dívida paga: o credor tem 5 dias úteis para tirar seu nome.", "O registro sai automaticamente depois de 5 anos."],
     docs: ["Consulta atualizada do Serasa/SPC/Boa Vista", "Comprovante de pagamento (se a dívida foi paga)", "Prova de que não contratou (boletim de ocorrência, se houve fraude)", "Protocolos de reclamação"],
-    passos: ["Consulte seu CPF nos cadastros e baixe o comprovante.", "Peça ao credor a retirada e a prova da dívida.", "Reclame no consumidor.gov.br.", "Procure a advogada para a retirada urgente e a indenização."],
+    passos: ["Consulte seu CPF nos cadastros e baixe o comprovante.", "Peça ao credor a retirada e a prova da dívida.", "Reclame no consumidor.gov.br.", "Procure orientação para avaliar a retirada e eventual indenização."],
     urgente: ["Crédito negado por causa da negativação", "Dívida que você nunca fez (possível fraude)"],
     fontes: [["Código de Defesa do Consumidor, art. 43", "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"], ["STJ — Súmulas", "https://scon.stj.jus.br/SCON/sumstj/"]],
   },
@@ -773,7 +773,7 @@ const ROTEIROS = {
     lei: [
       "O cancelamento deve ser possível sem precisar falar com atendente, e vale imediatamente após o pedido (Regulamento Geral de Direitos do Consumidor de Telecomunicações — Resolução Anatel 765/2023).",
       "Toda reclamação deve gerar número de protocolo, que a operadora deve informar.",
-      "Cobrança indevida deve ser devolvida em dobro, salvo engano justificável (CDC, art. 42, parágrafo único).",
+      "O que foi pago a mais por cobrança indevida deve ser devolvido em dobro, salvo engano justificável (CDC, art. 42, parágrafo único).",
     ],
     juris: ["STJ (EAREsp 676.608, 2021 — caso de telefonia): a devolução em dobro não depende de provar má-fé."],
     prazos: ["Guarde os protocolos: a operadora tem prazos curtos para responder.", "Valores cobrados a mais podem ser cobrados de volta mesmo meses depois — junte as faturas."],
@@ -793,7 +793,7 @@ const ROTEIROS = {
     lei: [
       "Quem cobra e recebe valor indevido deve devolver o dobro do que você pagou a mais, corrigido, salvo engano justificável (CDC, art. 42, parágrafo único).",
       "Para a devolução em dobro do CDC, é preciso ter pago; se só houve cobrança, você pode exigir o cancelamento.",
-      "Quem cobra na Justiça dívida já paga deve pagar ao devedor o dobro do que cobrou (Código Civil, art. 940).",
+      "Quem cobra na Justiça, de má-fé, dívida já paga deve pagar ao devedor o dobro do que cobrou (Código Civil, art. 940; STF, Súmula 159).",
     ],
     juris: ["STJ (EAREsp 676.608, 2021): a devolução em dobro não exige prova de má-fé — basta a cobrança contrária à boa-fé. A regra vale para cobranças a partir de 30/03/2021; para as anteriores, os tribunais costumam exigir má-fé."],
     prazos: ["Guarde os comprovantes de pagamento: eles são a prova do valor a devolver."],
@@ -839,16 +839,16 @@ const ROTEIROS = {
         "A dívida não muda: quando a concessionária repassa (cede) a dívida a outra empresa, a nova cobradora recebe a dívida como ela era — com os encargos que a lei permite. E você pode alegar contra ela tudo o que alegaria contra a concessionária (Código Civil, arts. 290 e 294).",
         "Encargos da conta de luz: em atraso, a distribuidora pode cobrar multa de 2%, juros de 1% ao mês e atualização monetária (regras da ANEEL e Lei 9.427/1996). Triplicar a dívida dificilmente cabe nesses limites.",
         "Parcelar com juros é crédito: se alguém cobra juros para parcelar, isso é operação de crédito. Só bancos e financeiras autorizados pelo Banco Central podem fazer isso (Lei 4.595/1964, arts. 17 e 18).",
-        "Quem não é autorizado tem limite de juros: a empresa que não é instituição financeira autorizada fica sujeita à Lei de Usura — juros de no máximo 12% ao ano (Decreto 22.626/1933; STF, Súmula 596, que só isenta as instituições financeiras).",
+        "Quem não é autorizado tem limite de juros: a empresa que não é instituição financeira autorizada não pode cobrar juros acima do limite legal. Desde a Lei 14.905/2024, esse limite é o dobro da taxa legal do Código Civil, que acompanha a Selic (Decreto 22.626/1933, art. 1º, com a redação da Lei 14.905/2024; STF, Súmula 596, que só isenta as instituições financeiras).",
         "Sem informação clara, não vale: no parcelamento, o consumidor deve ser informado antes da taxa de juros, dos encargos, do número de parcelas e do total a pagar (CDC, art. 52). Cláusula que não foi informada não obriga (CDC, art. 46).",
         "Como checar: no site do Banco Central há a consulta de instituições autorizadas a funcionar. Se a cobradora não aparece lá e cobra juros de parcelamento, há um forte indício de irregularidade.",
       ],
     },
     lei: [
       "Os serviços públicos devem ser adequados, eficientes, seguros e contínuos (CDC, art. 22).",
-      "É abusivo exigir vantagem manifestamente excessiva, e o valor cobrado indevidamente deve ser devolvido em dobro (CDC, arts. 39, V, e 42, parágrafo único).",
+      "É abusivo exigir vantagem manifestamente excessiva, e o que for pago a mais por cobrança indevida deve ser devolvido em dobro, salvo engano justificável (CDC, arts. 39, V, e 42, parágrafo único).",
       "Energia: a suspensão por falta de pagamento exige aviso prévio de 15 dias e não pode ocorrer depois de 90 dias do vencimento da fatura, nem às sextas, fins de semana, feriados ou vésperas (Resolução Normativa ANEEL 1.000/2021).",
-      "Água e esgoto: a suspensão por falta de pagamento exige aviso prévio de pelo menos 30 dias, preservadas as condições mínimas de saúde para os usuários protegidos pela Lei 11.445/2007 (art. 40, §3º). No DF, a Resolução Adasa 14/2011 também prevê antecedência mínima de 30 dias; em outros locais, confira a regulação aplicável.",
+      "Água e esgoto: a suspensão por falta de pagamento exige aviso prévio de pelo menos 30 dias, preservadas as condições mínimas de saúde para os usuários protegidos pela Lei 11.445/2007 (art. 40, §§ 2º e 3º). No DF, a Resolução Adasa 14/2011 também prevê antecedência mínima de 30 dias; em outros locais, confira a regulação aplicável.",
       "Telefonia: a prestadora pode suspender o serviço 15 dias após a notificação do débito vencido, mantidos os serviços que devem continuar acessíveis; após 60 dias de suspensão, pode rescindir o contrato com nova notificação (Anatel, Resolução 765/2023, arts. 70 a 76). Gás canalizado: valem a regra estadual ou distrital e o contrato de concessão.",
     ],
     juris: [
@@ -897,7 +897,7 @@ const ROTEIROS = {
     lei: [
       "O consumidor tem direito à informação clara sobre o que está sendo cobrado e à revisão da fatura contestada (CDC, art. 6º, III; normas da ANEEL e das agências de saneamento).",
       "Você pode pedir a verificação do medidor ou do hidrômetro. Na energia, a distribuidora tem até 30 dias para a inspeção solicitada; se ela confirmar o funcionamento regular, pode haver cobrança nas condições da norma (REN ANEEL 1.000/2021, arts. 250 a 254). No DF, a Adasa prevê aferição gratuita do hidrômetro a cada dois anos e sem custo antes disso se houver erro acima do admissível (Resolução Adasa 14/2011).",
-      "Cobrança acima do consumo real deve ser devolvida em dobro, salvo engano justificável (CDC, art. 42).",
+      "O que foi pago a mais por cobrança acima do consumo real deve ser devolvido em dobro, salvo engano justificável (CDC, art. 42, parágrafo único).",
     ],
     juris: ["Há decisões condenando a concessionária quando ela própria reconhece o erro de medição, mas também decisões a favor da empresa quando o histórico mostra vazamento interno no imóvel — por isso a prova conta muito."],
     divergencia: ["Vazamento oculto: no DF, a Resolução Adasa 14/2011 (art. 118) prevê desconto sobre o consumo excedente quando o vazamento imperceptível for constatado e reparado. Peça a revisão à Caesb com prova do conserto (fotos, vídeos ou materiais usados); o desconto segue a faixa de consumo médio e as condições da resolução. Em outros locais, confira a regra da agência."],
@@ -1088,7 +1088,7 @@ const ROTEIROS = {
       { q: "Você recebeu a intimação do cartório antes do protesto?", a: ["Sim", "Não", "Não sei"] },
     ],
     lei: [
-      "Antes de protestar, o cartório deve intimar o devedor, que tem 3 dias úteis para pagar ou se manifestar (Lei 9.492/1997, arts. 12 e 14).",
+      "Antes de protestar, o cartório deve intimar o devedor, e o protesto só é lavrado depois de 3 dias úteis contados da protocolização do título, prazo em que o devedor pode pagar ou se manifestar (Lei 9.492/1997, arts. 12 e 14).",
       "O cancelamento é pedido no Tabelionato de Protesto com o título original ou com a carta de anuência do credor, com firma reconhecida (Lei 9.492/1997, art. 26).",
       "Se o motivo não for o pagamento (ex.: dívida indevida), o cancelamento é feito por ordem judicial (Lei 9.492/1997, art. 26, §3º).",
       "As regras dos cartórios de protesto estão consolidadas no Código Nacional de Normas do Foro Extrajudicial (Provimento CNJ 149/2023), que também prevê medidas de incentivo à renegociação de dívidas protestadas.",
@@ -1098,8 +1098,8 @@ const ROTEIROS = {
       "Protesto indevido (dívida inexistente ou já paga antes do protesto) costuma gerar dano moral presumido para pessoa física, segundo a jurisprudência do STJ.",
     ],
     divergencia: ["Quem paga as taxas do cancelamento quando o protesto é declarado indevido na Justiça: há decisões que impõem o custo ao credor e outras que condicionam o cancelamento ao pagamento dos emolumentos."],
-    prazos: ["Na intimação, você tem 3 dias úteis para pagar no cartório e evitar o protesto.", "Depois de pagar ao credor, peça logo a carta de anuência."],
-    docs: ["Intimação do cartório", "Comprovante de pagamento", "Título original ou carta de anuência com firma reconhecida", "Certidão de protesto (consultável gratuitamente em sites oficiais dos tabeliães)"],
+    prazos: ["O protesto só é lavrado depois de 3 dias úteis contados da protocolização do título. Ao receber a intimação, pague no cartório ou se manifeste logo.", "Depois de pagar ao credor, peça logo a carta de anuência."],
+    docs: ["Intimação do cartório", "Comprovante de pagamento", "Título original ou carta de anuência com firma reconhecida", "Certidão de protesto (a consulta é gratuita no site da Central de Protestos; a certidão é paga)"],
     passos: ["Consulte gratuitamente se há protesto no seu CPF no site oficial dos tabeliães de protesto.", "Se pagou, peça ao credor a carta de anuência e leve ao cartório.", "Se a dívida é indevida, procure a advogada: pode caber pedido urgente de suspensão e indenização."],
     urgente: ["Protesto de dívida que você não reconhece", "Crédito negado ou empréstimo/financiamento travado", "Intimação recebida com prazo de 3 dias correndo"],
     fontes: [["Lei 9.492/1997 (protesto)", "https://www.planalto.gov.br/ccivil_03/leis/l9492.htm"], ["STJ — Tema 725", "https://processo.stj.jus.br/repetitivos/temas_repetitivos/"], ["CNJ — Código Nacional de Normas (Provimento 149/2023)", "https://atos.cnj.jus.br/"]],
@@ -1189,7 +1189,7 @@ const ROTEIROS = {
     lei: ["Os planos devem cobrir quimioterapia, inclusive a oral em casa, e radioterapia (Lei 9.656/1998, art. 12, com a Lei 12.880/2013).", "No SUS, o paciente com câncer tem direito de iniciar o tratamento em até 60 dias do diagnóstico (Lei 12.732/2012, art. 2º).", "No SUS, os exames para confirmar a suspeita de câncer devem ser feitos em até 30 dias (Lei 13.896/2019)."],
     juris: ["STF, ADI 7265 (2025): critérios para cobertura de tratamento fora do rol da ANS, como medicamentos oncológicos novos — prescrição médica, evidência científica e registro na Anvisa, entre outros."],
     prazos: ["SUS: 30 dias para exames de confirmação e 60 dias para começar o tratamento.", "Plano: negativa em urgência pode ser levada à Justiça no mesmo dia."], docs: ["Laudo e exames do diagnóstico (com data)", "Prescrição e relatório do oncologista", "Negativa por escrito"],
-    passos: ["Anote a data do diagnóstico.", "Peça a negativa por escrito e reclame na ANS (plano) ou na Ouvidoria do SUS.", "Procure a advogada com urgência: tratamento oncológico costuma justificar liminar."], urgente: ["Tratamento atrasado ou interrompido", "Medicamento negado"],
+    passos: ["Anote a data do diagnóstico.", "Peça a negativa por escrito e reclame na ANS (plano) ou na Ouvidoria do SUS.", "Procure orientação jurídica com urgência: a demora no tratamento pode justificar pedido de liminar."], urgente: ["Tratamento atrasado ou interrompido", "Medicamento negado"],
     fontes: [["Lei 12.732/2012", "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12732.htm"], ["Lei 9.656/1998", "https://www.planalto.gov.br/ccivil_03/leis/l9656.htm"], ["Lei 13.896/2019", "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13896.htm"]],
   },
   "reembolso": {
@@ -1306,7 +1306,7 @@ const ROTEIROS = {
   "licitacao-recurso": {
     acolhe: "Em licitação os prazos são curtos — perder um dia pode significar perder o direito de recorrer.",
     perguntas: [{ q: "Contra o quê você quer recorrer?", a: ["O edital", "A habilitação ou inabilitação", "O julgamento das propostas", "A anulação ou revogação"] }, { q: "Qual a lei da licitação?", a: ["Lei 14.133/2021", "Lei de estatais (13.303/2016)", "Não sei"] }, { q: "Você manifestou intenção de recorrer na sessão?", a: ["Sim", "Não", "Não houve essa fase"] }],
-    lei: ["Impugnação do edital ou pedido de esclarecimento: até 3 dias úteis antes da abertura (Lei 14.133/2021, art. 164).", "Recurso contra habilitação, inabilitação, julgamento das propostas, anulação ou revogação: 3 dias úteis da intimação ou da lavratura da ata (Lei 14.133/2021, art. 165, I).", "A intenção de recorrer deve ser manifestada imediatamente na sessão, quando o edital assim prever (art. 165, §1º)."],
+    lei: ["Impugnação do edital ou pedido de esclarecimento: até 3 dias úteis antes da abertura (Lei 14.133/2021, art. 164). Nas licitações de estatais (Lei 13.303/2016), a impugnação vai até 5 dias úteis antes da abertura e o recurso tem prazo de 5 dias úteis (art. 87, §1º, e art. 59).", "Recurso contra habilitação, inabilitação, julgamento das propostas, anulação ou revogação: 3 dias úteis da intimação ou da lavratura da ata (Lei 14.133/2021, art. 165, I).", "A intenção de recorrer deve ser manifestada imediatamente na sessão, quando o edital assim prever (art. 165, §1º)."],
     juris: ["Os tribunais de contas e o Judiciário costumam anular inabilitações por excesso de formalismo quando o vício é sanável."],
     prazos: ["3 dias úteis — conte com atenção."], docs: ["Edital e anexos", "Ata da sessão", "Proposta e documentos de habilitação", "Decisão recorrida"],
     passos: ["Manifeste a intenção de recorrer na sessão, se for o caso.", "Apresente o recurso em 3 dias úteis.", "Procure a advogada no mesmo dia da decisão."], urgente: ["Prazo de 3 dias correndo", "Contratação prestes a ser assinada"],
@@ -1424,7 +1424,7 @@ const ROTEIROS = {
   "salario-maternidade": {
     acolhe: "O salário-maternidade vale para mães empregadas, autônomas, MEI, desempregadas em período de graça e também para adoção.",
     perguntas: [{ q: "Qual a sua situação?", a: ["Empregada com carteira", "Autônoma, MEI ou facultativa", "Desempregada", "Trabalhadora rural"], ajuda: ["qualidade de segurado"] }, { q: "É por:", a: ["Parto", "Adoção ou guarda para adoção", "Aborto não criminoso"] }, { q: "Quando foi o parto ou a adoção?", a: ["Há menos de 5 anos", "Há mais de 5 anos"] }],
-    lei: ["O benefício é pago por 120 dias (Lei 8.213/1991, art. 71).", "Empregada com carteira recebe pela empresa; nos demais casos, o pedido é feito ao INSS.", "Desempregada pode ter direito se ainda estiver no período de graça (Lei 8.213/1991, art. 15).", "O salário-maternidade do RGPS está dispensado de carência, inclusive para contribuintes individuais, MEI e facultativas, após o julgamento do STF e a regulamentação do INSS. É preciso comprovar a qualidade de segurada ou segurado na data do fato gerador, conforme a categoria."],
+    lei: ["O benefício é pago por 120 dias (Lei 8.213/1991, art. 71).", "Empregada com carteira recebe pela empresa, salvo em adoção ou guarda para adoção, em que o pagamento é feito pelo INSS; a empregada doméstica e as demais seguradas pedem direto ao INSS.", "Desempregada pode ter direito se ainda estiver no período de graça (Lei 8.213/1991, art. 15).", "O salário-maternidade do RGPS está dispensado de carência, inclusive para contribuintes individuais, MEI e facultativas, após o julgamento do STF e a regulamentação do INSS. É preciso comprovar a qualidade de segurada ou segurado na data do fato gerador, conforme a categoria."],
     juris: ["Em aborto não criminoso, o benefício é de 2 semanas (Decreto 3.048/1999, art. 93, §5º)."],
     prazos: ["Pode ser pedido em até 5 anos do parto."], docs: ["Certidão de nascimento ou termo de guarda/adoção", "Documentos pessoais", "CNIS"],
     passos: ["Peça pelo Meu INSS ou 135.", "Se negarem, recorra em 30 dias ou procure a advogada."], urgente: ["Prazo de 5 anos acabando", "Demissão durante a gravidez"],
@@ -1532,7 +1532,7 @@ const ROTEIROS = {
   "tempo-militar": {
     acolhe: "Tempo de serviço militar obrigatório e, em certos casos, de aluno-aprendiz contam para a aposentadoria.",
     perguntas: [{ q: "Qual o período?", a: ["Serviço militar obrigatório", "Aluno-aprendiz (escola técnica)", "Os dois"] }, { q: "Já aparece no CNIS?", a: ["Sim", "Não"] }, { q: "Tem certidão do período?", a: ["Sim", "Não"] }],
-    lei: ["O tempo de serviço militar obrigatório conta como tempo de contribuição (Lei 8.213/1991, art. 55, I).", "O tempo de aluno-aprendiz pode contar quando houve retribuição paga pelo poder público (alimentação, fardamento, material) — conforme entendimento consolidado."],
+    lei: ["O tempo de serviço militar, obrigatório ou voluntário, conta como tempo de contribuição, desde que não tenha sido contado em outro regime (Lei 8.213/1991, art. 55, I).", "O tempo de aluno-aprendiz pode contar quando houve retribuição paga pelo poder público (alimentação, fardamento, material) — conforme entendimento consolidado."],
     juris: ["TCU, Súmula 96, e jurisprudência dos tribunais federais: o tempo de aluno-aprendiz conta quando comprovada a retribuição pecuniária, ainda que indireta, à conta do orçamento."],
     prazos: [], docs: ["Certificado de reservista e certidão do tempo militar", "Certidão da escola técnica com a retribuição recebida"],
     passos: ["Peça as certidões ao quartel ou à escola.", "Peça a inclusão no INSS.", "Procure a advogada se negarem."], urgente: [],
@@ -1542,9 +1542,9 @@ const ROTEIROS = {
   "seguro-negado": {
     acolhe: "Seguradora negou a indenização? Muitas negativas são questionáveis — mas os prazos para cobrar são curtos.",
     perguntas: [{ q: "Qual o seguro?", a: ["Vida ou acidentes pessoais", "Auto", "Residencial", "Prestamista (de empréstimo)"] }, { q: "Qual o motivo da negativa?", a: ["Doença preexistente", "Atraso no pagamento", "Embriaguez", "Outro"] }, { q: "Você é:", a: ["O segurado", "Beneficiário (família)"] }],
-    lei: ["Segurado e seguradora devem agir com boa-fé; omissões só tiram a cobertura se forem relevantes e de má-fé (Código Civil, arts. 765 e 766).", "Prazos para cobrar: 1 ano para o segurado contra a seguradora (Código Civil, art. 206, §1º, II); 3 anos para o beneficiário (art. 206, §3º, IX)."],
+    lei: ["Segurado e seguradora devem agir com boa-fé; omissões só tiram a cobertura se forem relevantes e de má-fé (Código Civil, arts. 765 e 766).", "Prazos para cobrar: nos contratos regidos pela Lei 15.040/2024 (em vigor desde dezembro de 2025), o segurado tem 1 ano da ciência da recusa e o beneficiário tem 3 anos (art. 126). Para contratos anteriores, valem os prazos do Código Civil (art. 206, §1º, II, e §3º, IX)."],
     juris: ["STJ, Súmula 616: a indenização é devida se a seguradora não avisou previamente o segurado sobre o atraso no pagamento antes de suspender ou cancelar.", "STJ, Súmula 620: a embriaguez do segurado não afasta, por si só, a indenização no seguro de vida.", "STJ, Súmula 610: suicídio nos 2 primeiros anos do contrato não é coberto, mas a seguradora devolve a reserva acumulada."],
-    prazos: ["1 ano (segurado) ou 3 anos (beneficiário) — o prazo fica suspenso enquanto a seguradora analisa o pedido."], docs: ["Apólice e condições gerais", "Negativa por escrito", "Boletim de ocorrência, laudos ou certidão de óbito"],
+    prazos: ["1 ano (segurado) ou 3 anos (beneficiário). Confira se o contrato é anterior ou posterior à Lei 15.040/2024, porque a contagem muda."], docs: ["Apólice e condições gerais", "Negativa por escrito", "Boletim de ocorrência, laudos ou certidão de óbito"],
     passos: ["Peça a negativa por escrito.", "Reclame no consumidor.gov.br (seguradoras são reguladas pela Susep).", "Procure a advogada antes de o prazo acabar."], urgente: ["Prazo de 1 ano acabando", "Família sem renda após falecimento"],
     fontes: [["Código Civil, arts. 765, 766 e 206", "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"], ["STJ — Súmulas", "https://scon.stj.jus.br/SCON/sumstj/"]],
   },
@@ -1581,7 +1581,7 @@ const ROTEIROS = {
     lei: ["É proibido condicionar um produto ou serviço à compra de outro (venda casada) (CDC, art. 39, I).", "Os bancos devem oferecer gratuitamente um conjunto de serviços essenciais da conta (Resolução CMN 3.919/2010)."],
     juris: ["STJ, Tema 972: o consumidor não pode ser obrigado a contratar seguro com a seguradora indicada pelo banco no financiamento.", "STJ, Tema 958: tarifas de avaliação do bem e de registro do contrato são válidas se o serviço foi efetivamente prestado; caso contrário, devem ser devolvidas."],
     prazos: [], docs: ["Contrato", "Extratos com as tarifas e o seguro"],
-    passos: ["Peça o cancelamento e a devolução por escrito.", "Reclame no Banco Central e no consumidor.gov.br.", "Procure a advogada para a devolução em dobro."], urgente: [],
+    passos: ["Peça o cancelamento e a devolução por escrito.", "Reclame no Banco Central e no consumidor.gov.br.", "Procure orientação para avaliar a devolução, que pode ser em dobro."], urgente: [],
     fontes: [["Código de Defesa do Consumidor, art. 39", "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"], ["STJ — repetitivos", "https://processo.stj.jus.br/repetitivos/temas_repetitivos/"]],
   },
   "turismo": {
@@ -1700,7 +1700,7 @@ const ROTEIROS = {
     perguntas: [{ q: "O que você quer?", a: ["Vender minha parte", "Renunciar à herança", "Doar minha parte a outro herdeiro"] }, { q: "O inventário já começou?", a: ["Sim", "Não"] }, { q: "Os outros herdeiros sabem?", a: ["Sim", "Não"] }],
     lei: ["A cessão de direitos hereditários exige escritura pública (Código Civil, art. 1.793).", "Os coerdeiros têm preferência para comprar a parte de quem quer vender a estranho (Código Civil, arts. 1.794 e 1.795).", "A renúncia à herança deve ser expressa, por escritura pública ou termo judicial, e não pode ser parcial (Código Civil, arts. 1.806 e 1.808)."],
     juris: ["Renúncia “em favor” de alguém específico é, na prática, cessão — e pode gerar imposto duas vezes."],
-    prazos: ["Coerdeiro preterido tem 180 dias para exercer a preferência (Código Civil, art. 1.795)."], docs: ["Certidão de óbito", "Documentos dos herdeiros", "Informações do inventário"],
+    prazos: ["Coerdeiro preterido tem 180 dias, contados da transmissão, para exercer a preferência, depositando o preço (Código Civil, art. 1.795)."], docs: ["Certidão de óbito", "Documentos dos herdeiros", "Informações do inventário"],
     passos: ["Avise os coerdeiros sobre a venda.", "Faça a escritura no Cartório de Notas.", "Procure a advogada para evitar imposto em dobro."], urgente: [],
     fontes: [["Código Civil, arts. 1.793 a 1.813", "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"]],
   },

@@ -15,7 +15,8 @@ for interno in \
   "$DIST/plataforma-direito/conteudo" \
   "$DIST/plataforma-direito/ferramentas" \
   "$DIST/plataforma-direito/skills" \
-  "$DIST/plataforma-direito/escritorio/dac/testes"; do
+  "$DIST/plataforma-direito/escritorio/dac/testes" \
+  "$DIST/aposentadoria-app/fotolivro"; do
   if [ -e "$interno" ]; then rm -r -- "$interno"; fi
 done
 
