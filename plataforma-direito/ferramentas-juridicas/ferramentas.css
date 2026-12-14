@@ -1,4 +1,5 @@
 /* Ferramentas jurídicas — complementa landing.css (paleta areia e verde-sálvia), sem mudar o resto do site. */
+.sim [hidden]{display:none!important}
 .hero-ferr{padding:130px 0 80px}
 .trilha{margin:0 0 14px;font-size:.88rem;color:var(--suave)}.trilha a{color:#5f7d6b;text-decoration:none}
 .lista-limpa li{display:grid;gap:2px}.lista-limpa li span{color:#555049;font-size:.95rem}
