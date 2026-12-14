@@ -47,7 +47,7 @@ const SAUDE_NEGATIVA_FU = {
     if (a.escrito === "Não") items.push("Peça a negativa por escrito, com o motivo, pelo SAC da operadora. Anote o protocolo.");
     if (a.relatorio === "Não") items.push("Peça ao médico um relatório com diagnóstico, por que o procedimento é necessário e o risco de não fazer. É a prova mais importante.");
     const byReason = {
-      "Fora do rol da ANS": "“Fora do rol” não encerra a questão: a Lei 14.454/2022 admite cobertura fora do rol quando há comprovação científica ou recomendação de órgão técnico.",
+      "Fora do rol da ANS": "“Fora do rol” não encerra a questão: a cobertura fora do rol é excepcional e, desde a decisão do STF na ADI 7.265, exige requisitos cumulativos, como prescrição por profissional habilitado, falta de alternativa no rol, evidência científica robusta e registro na Anvisa.",
       "Carência": "Em urgência e emergência, a carência máxima é de 24 horas. Para outros casos, confira as datas de contratação e de carência no contrato.",
       "Doença preexistente": "A operadora só pode limitar cobertura por doença preexistente se ela foi declarada na contratação, por até 24 meses (cobertura parcial temporária). Fora disso, a negativa é questionável.",
       "Não está no contrato": "Procedimentos do rol da ANS são obrigatórios para o tipo de plano (ambulatorial, hospitalar, obstétrico), mesmo que o contrato não os cite.",
