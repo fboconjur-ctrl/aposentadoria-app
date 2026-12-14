@@ -34,7 +34,7 @@
       acoes: [["Perguntar o valor no WhatsApp", "zap"]] },
     { id: "robo", re: /voce e (um )?robo|e (um )?robo|inteligencia artificial|chatgpt|quem (esta )?(me )?respond|e uma pessoa|tem alguem ai|falar com (um )?humano|falar com (a )?advogada/,
       titulo: "Quem responde aqui",
-      texto: "Este site funciona sozinho: os textos foram escritos e revisados pela advogada, e você navega por eles. Para falar com a advogada de verdade, use o WhatsApp. Ela responde nos horários de atendimento: segunda, quarta e sexta, das 9h às 12h; terça e quinta, das 14h às 17h.",
+      texto: "Este site funciona sozinho: os textos são informativos e organizados a partir de fontes oficiais, e você navega por eles. Para falar com a advogada de verdade, use o WhatsApp. Ela responde nos horários de atendimento: segunda, quarta e sexta, das 9h às 12h; terça e quinta, das 14h às 17h.",
       acoes: [["Falar com a advogada", "zap"]] },
     { id: "urgente-prazo", seguir: true, re: /prazo (vence|acaba|termina) (hoje|amanha)|vence (hoje|amanha)|ultimo dia|audiencia (hoje|amanha)|pericia (hoje|amanha)|urgente|urgencia/,
       titulo: "É urgente?",

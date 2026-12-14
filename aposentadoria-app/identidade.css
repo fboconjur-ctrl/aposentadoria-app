@@ -21,6 +21,8 @@ input,select,textarea{border-radius:10px;border-color:var(--line);background:var
 .portal-grid{display:block}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
 .portal-sidebar{position:static}
+/* Site público: sem campos de dados pessoais, sem relatório/parecer e sem atendimentos salvos (uso só do escritório). */
+#dadosRelatorio,#reportTab,#clientsTab,#generateOpinionPdf{display:none!important}
 .tab-button{width:auto;padding:10px 16px}
 .tab-button small{display:none}
 .tab-button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
