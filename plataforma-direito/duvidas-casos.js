@@ -244,12 +244,12 @@ Object.assign(DUVIDAS_CASOS, {
     ["A internet não entrega a velocidade contratada. Tenho direito?", "Compare o serviço prestado com a oferta contratada e guarde medições feitas em condições adequadas, com datas e horários. Reclame na operadora e peça correção. O abatimento ou a rescisão sem multa depende da falha demonstrada e das condições aplicáveis."],
   ],
   "cobranca-dobro": [
-    ["Paguei uma cobrança indevida. Recebo em dobro?", "Em muitos casos, sim. O Código de Defesa do Consumidor (art. 42) garante a devolução em dobro do que foi pago indevidamente, salvo engano justificável da empresa."],
+    ["Paguei uma cobrança indevida. Recebo em dobro?", "Pode ser. O Código de Defesa do Consumidor (art. 42, parágrafo único) prevê a devolução em dobro do que foi pago indevidamente, salvo engano justificável da empresa. Cada cobrança precisa ser analisada."],
     ["Preciso provar que a empresa agiu de má-fé?", "Não necessariamente. O STJ entende que basta a cobrança contrariar a boa-fé, sem precisar provar a intenção. A análise é feita caso a caso."],
     ["E se eu só fui cobrado, mas não paguei?", "Aí não há devolução em dobro, mas a cobrança indevida pode ser cancelada e, se houver negativação ou constrangimento, gerar indenização."],
   ],
   "ligacoes-cobranca": [
-    ["Recebo dezenas de ligações de cobrança por dia. Isso é permitido?", "Não. A cobrança não pode expor ao ridículo nem constranger. Ligações excessivas, em horários inadequados ou para familiares e trabalho podem gerar indenização."],
+    ["Recebo dezenas de ligações de cobrança por dia. Isso é permitido?", "A cobrança é permitida, mas não pode expor ao ridículo nem constranger (CDC, art. 42). Ligações excessivas, em horários inadequados ou para familiares e trabalho podem gerar indenização."],
     ["Como paro as ligações de telemarketing?", "O Não Me Perturbe permite bloquear ofertas abrangidas pelo cadastro, como telemarketing de telecomunicações e de crédito consignado das instituições participantes. Para outras ofertas, verifique canais próprios da empresa e do Procon. Cobrança de dívida segue regras distintas."],
     ["O que devo guardar como prova?", "Prints do histórico de chamadas com datas e horários, gravações (você pode gravar as próprias ligações) e mensagens."],
   ],
@@ -274,7 +274,7 @@ Object.assign(DUVIDAS_CASOS, {
     ["Assinei um termo sem entender. Ainda dá para contestar?", "Sim. O termo assinado não impede a discussão, principalmente se não houve perícia ou o cálculo é abusivo."],
   ],
   "cancelamento-curso": [
-    ["Quero desistir do curso. Tenho que pagar o curso inteiro?", "Não. Multas que obrigam a pagar todas as parcelas restantes costumam ser abusivas. Em regra, cabe uma multa razoável e o pagamento proporcional ao que foi usado."],
+    ["Quero desistir do curso. Tenho que pagar o curso inteiro?", "Em regra, não. Multas que obrigam a pagar todas as parcelas restantes costumam ser consideradas abusivas. Em regra, cabe uma multa razoável e o pagamento proporcional ao que foi usado."],
     ["Já paguei adiantado. Recebo de volta?", "Sim, a parte não utilizada, descontada uma multa razoável prevista no contrato."],
     ["Como faço o cancelamento?", "Por escrito (e-mail ou protocolo), guardando o comprovante. A data desse pedido é importante para o cálculo."],
   ],
@@ -452,7 +452,7 @@ Object.assign(DUVIDAS_CASOS, {
   ],
   "oncologico": [
     ["O plano tem que cobrir o tratamento do câncer?", "Sim. Quimioterapia, radioterapia, cirurgias e diversos medicamentos, inclusive orais em uso domiciliar previstos pela ANS, têm cobertura obrigatória."],
-    ["O plano negou um medicamento novo. Pode?", "No SUS, o primeiro tratamento deve iniciar em até 60 dias a partir do diagnóstico firmado em laudo patológico, ou antes se houver necessidade terapêutica registrada. No plano privado, verifique os prazos da ANS e a urgência clínica indicada."],
+    ["O plano negou um medicamento novo. Pode?", "Se o medicamento estiver no rol da ANS para aquela indicação, a cobertura é obrigatória. Fora do rol, a cobertura é excepcional: o STF (ADI 7.265) exige, ao mesmo tempo, prescrição por profissional habilitado, falta de negativa expressa da ANS ou de análise pendente de incorporação, falta de alternativa adequada no rol, evidências científicas robustas e registro na Anvisa. Peça a negativa por escrito e um relatório detalhado do oncologista."],
     ["Tenho prazo para começar o tratamento?", "A lei garante que o paciente do SUS inicie o tratamento em até 60 dias após o diagnóstico. No plano, valem os prazos da ANS e a urgência indicada pelo médico."],
   ],
   "reembolso": [
@@ -464,7 +464,7 @@ Object.assign(DUVIDAS_CASOS, {
     ["Como sei se foi erro médico?", "Nem todo resultado ruim é erro. O erro acontece quando o profissional age com imprudência, negligência ou imperícia. Normalmente é preciso uma análise técnica (perícia)."],
     ["Quem responde: o médico ou o hospital?", "Podem responder o hospital, a clínica, o plano e o próprio médico, conforme o caso. O hospital responde pelos serviços que presta."],
     ["Quais provas reunir?", "Prontuário médico completo (é seu direito pedir cópia), exames, receitas, fotos e relatórios de outros médicos."],
-    ["Qual o prazo para entrar com ação?", "O prazo depende da rota e do pedido. No transporte aéreo internacional, a Convenção de Montreal prevê dois anos para as pretensões abrangidas por ela, como danos materiais. O STF afastou sua aplicação aos danos extrapatrimoniais. Confira separadamente cada pedido e a data do voo."],
+    ["Qual o prazo para entrar com ação?", "Em regra, 5 anos contados do conhecimento do dano e de quem o causou, quando há relação de consumo, como com hospital ou clínica particular (CDC, art. 27). Contra hospital público, o prazo também é de 5 anos (Decreto 20.910/1932). Confira as datas do seu caso."],
   ],
   "home-care": [
     ["O plano é obrigado a cobrir home care?", "Quando há indicação médica de internação domiciliar em substituição à hospitalar, os tribunais entendem que o plano não pode negar, mesmo que o contrato exclua."],
@@ -493,7 +493,7 @@ Object.assign(DUVIDAS_CASOS, {
   ],
   "fertilizacao": [
     ["O plano é obrigado a cobrir fertilização in vitro?", "Em regra, não. O STJ decidiu que a fertilização in vitro não tem cobertura obrigatória, salvo previsão no contrato."],
-    ["Há exceções?", "A Justiça tem admitido em casos específicos, como preservação de fertilidade antes de tratamento de câncer. Cada caso deve ser avaliado."],
+    ["Há exceções?", "A exceção reconhecida pelo STJ é o congelamento de óvulos antes da quimioterapia, para preservar a fertilidade. A fertilização in vitro em si continua sem cobertura obrigatória, salvo previsão no contrato. Cada caso deve ser avaliado."],
     ["E o tratamento da infertilidade?", "Procedimentos de diagnóstico e tratamento de causas da infertilidade previstos no rol (como algumas cirurgias) têm cobertura."],
   ],
   "portabilidade": [
@@ -504,11 +504,11 @@ Object.assign(DUVIDAS_CASOS, {
   "uti-sus": [
     ["Não há vaga de UTI pelo SUS. O que fazer?", "É uma situação de urgência. Com o relatório médico indicando a necessidade de UTI, é possível pedir à Justiça (inclusive no plantão) que o poder público providencie a vaga, até em hospital particular, às custas do Estado."],
     ["Quanto tempo demora?", "O tempo depende da situação clínica, da regulação e da análise judicial, se houver pedido urgente. Peça à unidade o número do protocolo na regulação e relatório que indique a necessidade de UTI e o risco da espera."],
-    ["Quem pode pedir?", "Os próprios moradores, associações, o município e outros legitimados. Na Reurb de interesse social, para população de baixa renda, os custos são menores ou gratuitos."],
+    ["Quem pode pedir?", "O próprio paciente ou, se ele não tiver condições, um familiar ou responsável, com advogado, Defensoria Pública ou Ministério Público. Tenha em mãos o relatório médico e o número do pedido na central de regulação."],
   ],
   "odontologico": [
     ["O plano odontológico pode negar tratamento?", "Deve cobrir os procedimentos do rol da ANS para a segmentação contratada. Negativas devem ser por escrito e fundamentadas."],
-    ["O dentista errou no tratamento. Tenho direito a quê?", "Ao refazimento, ao reembolso do que pagou e, conforme o caso, a indenização. Reúna o prontuário, radiografias e orçamentos de correção."],
+    ["O dentista errou no tratamento. Tenho direito a quê?", "O CDC permite escolher entre refazer o serviço sem custo, receber de volta o que pagou ou ter abatimento no preço (art. 20), além de indenização por danos, conforme o caso. Reúna o prontuário, radiografias e orçamentos de correção."],
     ["Quanto tempo tenho para reclamar?", "Para vício do serviço, o CDC prevê, em regra, prazo de 30 dias para serviços não duráveis e 90 dias para duráveis. Em vício oculto, a contagem começa quando o defeito se evidencia. Para indenização por dano decorrente de fato do serviço, o prazo do CDC é de cinco anos da ciência do dano e da autoria."],
   ],
 });
@@ -520,7 +520,7 @@ Object.assign(DUVIDAS_CASOS, {
     ["O grau muda o tempo de contribuição exigido?", "Na aposentadoria por tempo de contribuição da pessoa com deficiência, a gradação muda o mínimo exigido. Na aposentadoria por idade, a idade é de 55 anos para mulheres e 60 para homens, com pelo menos 15 anos de contribuição e deficiência durante igual período, independentemente do grau."],
   ],
   "pontos-2026": [
-    ["Quantos pontos preciso em 2026?", "Em 2026, a transição por pontos exige 93 pontos e 30 anos de contribuição para mulheres, ou pontos e 35 anos para homens. Somam-se idade e tempo de contribuição. A exigência sobe um ponto por ano até os limites de 100 e 105, respectivamente."],
+    ["Quantos pontos preciso em 2026?", "Em 2026, a transição por pontos exige 93 pontos e 30 anos de contribuição para mulheres, ou 103 pontos e 35 anos para homens. Somam-se idade e tempo de contribuição. A exigência sobe um ponto por ano até os limites de 100 e 105, respectivamente."],
     ["Essa regra serve para mim?", "Só para quem já contribuía antes de 13/11/2019. A advogada compara com as outras regras de transição para ver a mais vantajosa."],
     ["Frações de ano contam?", "Sim, meses de idade e de contribuição entram na conta."],
   ],
@@ -602,7 +602,7 @@ Object.assign(DUVIDAS_CASOS, {
     ["Vale a pena complementar?", "Depende do seu objetivo e do tempo que falta. A simulação mostra se compensa."],
   ],
   "tempo-militar": [
-    ["Tempo de serviço militar conta para aposentadoria?", "Sim. O tempo de serviço militar obrigatório conta como tempo de contribuição, com certidão das Forças Armadas."],
+    ["Tempo de serviço militar conta para aposentadoria?", "Sim. O tempo de serviço militar, obrigatório ou voluntário, conta como tempo de contribuição, com certidão das Forças Armadas, desde que não tenha sido usado em outro regime."],
     ["E aluno-aprendiz?", "Pode contar, se houve remuneração (inclusive indireta, como alimentação e alojamento) à conta do orçamento público. A certidão da escola é a prova principal."],
     ["Como incluir esses períodos?", "Com as certidões, você pede a averbação no INSS, de preferência antes de pedir a aposentadoria."],
   ],

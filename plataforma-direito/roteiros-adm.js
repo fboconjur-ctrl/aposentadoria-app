@@ -20,7 +20,7 @@ Object.assign(ROTEIROS, {
   "demissao-servidor": {
     acolhe: "Demissão de servidor só pode acontecer depois de processo regular — e, se for ilegal, cabe reintegração.",
     perguntas: [{ q: "Em que fase está?", a: ["PAD em andamento", "Já fui demitido(a)", "Fui demitido(a) há muito tempo"] }],
-    lei: ["O servidor estável só perde o cargo por sentença judicial definitiva, processo administrativo com ampla defesa ou avaliação periódica de desempenho (Constituição, art. 41, §1º).", "Invalidada a demissão por decisão judicial, o servidor é reintegrado, com ressarcimento das vantagens (Constituição, art. 41, §2º)."],
+    lei: ["O servidor estável só perde o cargo por sentença judicial definitiva, processo administrativo com ampla defesa ou avaliação periódica de desempenho (Constituição, art. 41, §1º).", "Invalidada a demissão por decisão judicial, o servidor é reintegrado, com ressarcimento de todas as vantagens (Constituição, art. 41, §2º; Lei 8.112/1990, art. 28)."],
     juris: ["STJ, Súmula 665: o controle judicial do PAD se restringe à regularidade do procedimento e à legalidade do ato, admitida a intervenção em situações como manifesta desproporcionalidade da pena."],
     prazos: ["A ação para anular a demissão deve ser proposta em até 5 anos (Decreto 20.910/1932)."],
     docs: ["Cópia integral do PAD", "Portaria de demissão", "Ficha funcional", "Provas da defesa"],
@@ -53,7 +53,7 @@ Object.assign(ROTEIROS, {
   "progressao-servidor": {
     acolhe: "Progressões e promoções atrasadas são uma das reclamações mais comuns de servidores — e costumam gerar valores retroativos.",
     perguntas: [{ q: "O que está acontecendo?", a: ["Progressão atrasada", "Avaliação não feita", "Promoção negada", "Reenquadramento errado"] }],
-    lei: ["As regras de progressão e promoção estão na lei do plano de carreira de cada cargo.", "Valores atrasados podem ser cobrados dos últimos 5 anos (Decreto 20.910/1932)."],
+    lei: ["As regras de progressão e promoção estão na lei do plano de carreira de cada cargo.", "Valores atrasados podem ser cobrados, em regra, dos últimos 5 anos (Decreto 20.910/1932). Se houve negativa expressa do direito, o prazo conta dessa negativa."],
     juris: ["STJ, Tema 1.075: cumpridos todos os requisitos legais da progressão, o excesso de gasto com pessoal (Lei de Responsabilidade Fiscal) não justifica a negativa.", "STJ, Súmula 85: sem negativa do próprio direito, a prescrição atinge só as parcelas anteriores aos 5 anos do ajuizamento."],
     prazos: ["5 anos para cobrar as diferenças."],
     docs: ["Lei do plano de carreira", "Ficha funcional", "Contracheques", "Pedido administrativo e resposta"],
@@ -86,7 +86,7 @@ Object.assign(ROTEIROS, {
   "reposicao-erario": {
     acolhe: "Receber aviso de que terá de devolver valores pagos 'a mais' assusta — mas nem sempre a devolução é devida.",
     perguntas: [{ q: "Por que o órgão quer a devolução?", a: ["Erro de cálculo do órgão", "Mudança de interpretação da lei", "Decisão judicial revertida", "Não sei"] }],
-    lei: ["Reposições e indenizações ao erário devem ser comunicadas ao servidor, com prazo para defesa e possibilidade de parcelamento (Lei 8.112/1990, art. 46)."],
+    lei: ["Reposições e indenizações ao erário devem ser comunicadas ao servidor, com possibilidade de parcelamento, e cada parcela não pode ser menor que 10% da remuneração (Lei 8.112/1990, art. 46, §1º). O direito de defesa decorre da Constituição (art. 5º, LV)."],
     juris: ["STJ, Tema 531: valores recebidos de boa-fé por interpretação errônea da lei pela Administração não precisam ser devolvidos.", "STJ, Tema 1.009: em erro operacional ou de cálculo, a devolução pode ser exigida, salvo se o servidor comprovar boa-fé objetiva (não tinha como perceber o erro)."],
     prazos: [],
     docs: ["Notificação de reposição", "Contracheques do período", "Ato que concedeu a vantagem"],
@@ -249,7 +249,7 @@ Object.assign(DUVIDAS_CASOS, {
   "reposicao-erario": [
     ["O órgão errou no meu salário e quer de volta. Tenho que devolver?", "Depende. Se o erro foi de interpretação da lei pela Administração e você recebeu de boa-fé, em regra não. Se foi erro de cálculo ou operacional, pode ter que devolver, a menos que mostre que não tinha como perceber o erro."],
     ["Podem descontar direto do meu salário?", "Só após comunicação e oportunidade de defesa, e com limites no valor de cada parcela."],
-    ["Assinei um termo de parcelamento. Ainda posso discutir?", "Pode, mas é melhor buscar orientação antes de assinar."],
+    ["Assinei um termo de parcelamento. Ainda posso discutir?", "Em regra, sim: assinar o parcelamento não impede discutir se o valor é devido. Guarde o termo e os comprovantes e procure orientação."],
   ],
   "questao-concurso": [
     ["A banca cobrou assunto que não estava no edital. Anula?", "Pode ser, se a incompatibilidade com o programa do edital for demonstrada. É uma das hipóteses de ilegalidade examinadas pela Justiça."],
@@ -286,7 +286,7 @@ Object.assign(DUVIDAS_CASOS, {
   ],
   "reequilibrio-contrato": [
     ["Os custos subiram muito. Posso pedir reajuste fora da data?", "O reajuste segue o índice e a data-base do contrato. Se houve força maior, caso fortuito, fato do príncipe ou fato imprevisível que inviabilize a execução, cabe a revisão extraordinária, observada a matriz de riscos — sempre durante a vigência e antes de eventual prorrogação."],
-    ["O órgão alterou o contrato e meu custo aumentou. Tenho direito?", "Sim. Se a alteração unilateral aumentar os encargos, a recomposição deve constar do mesmo termo aditivo (art. 130)."],
+    ["O órgão alterou o contrato e meu custo aumentou. Tenho direito?", "Em regra, sim. Se a alteração unilateral aumentar os encargos, a recomposição deve constar do mesmo termo aditivo (art. 130)."],
   ],
   "sancao-administrativa": [
     ["A multa do Procon é muito alta. Dá para reduzir?", "Sim, quando não respeita os critérios legais (no Procon: gravidade, vantagem auferida e condição econômica do fornecedor — CDC, art. 57) ou falta fundamentação."],
