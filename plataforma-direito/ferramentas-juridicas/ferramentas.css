@@ -1,0 +1,78 @@
+/* Ferramentas jurídicas — complementa landing.css (paleta areia e verde-sálvia), sem mudar o resto do site. */
+.sim [hidden]{display:none!important}
+.hero-ferr{padding:130px 0 80px}
+.trilha{margin:0 0 14px;font-size:.88rem;color:var(--suave)}.trilha a{color:#5f7d6b;text-decoration:none}
+.lista-limpa li{display:grid;gap:2px}.lista-limpa li span{color:#555049;font-size:.95rem}
+.selo-validacao{margin:18px 0 0;padding:12px 14px;border-radius:12px;background:#f6ede1;color:#7a5a36;font-size:.9rem}
+.faixa{background:#f6f1e9}
+
+/* Simulador */
+.sim{background:#fffdf9;border:1px solid var(--linha);border-radius:24px;box-shadow:0 20px 40px -28px rgba(60,50,40,.35);overflow:hidden}
+.etapas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--linha);background:#f8f3ec}
+.etapas li{display:flex;gap:12px;align-items:center;padding:18px 20px;color:var(--suave);border-right:1px solid var(--linha)}
+.etapas li:last-child{border-right:0}
+.etapas li span{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;border:1px solid #cdbfae;font-weight:700;font-size:.9rem}
+.etapas li b{display:block;font-size:.95rem;color:var(--tinta);font-weight:600}.etapas li small{display:block;font-size:.8rem;line-height:1.35}
+.etapas li.atual{background:#fffdf9}.etapas li.atual span{background:#5f7d6b;border-color:#5f7d6b;color:#fff}
+.etapas li.feita span{background:#e6ede8;border-color:#cfdcd3;color:#4b6656}
+.etapas li.clicavel{cursor:pointer}.etapas li.clicavel:hover b{text-decoration:underline}
+@media(max-width:760px){.etapas li small{display:none}.etapas li{padding:14px 12px;gap:8px}.etapas li b{font-size:.82rem}}
+@media(max-width:480px){.etapas li div{display:none}.etapas li{justify-content:center}}
+
+.sim-corpo{background:transparent;box-shadow:none;border-radius:0;padding:30px;display:block;color:var(--tinta)}
+.sim-corpo fieldset{border:0;margin:0;padding:0;display:grid;gap:16px}
+.sim-corpo legend{font:400 1.45rem/1.2 "Fraunces",Georgia,serif;margin-bottom:6px;padding:0}
+.sim-corpo label small{font-weight:400;color:var(--suave);font-size:.82rem}
+.sim-corpo input,.sim-corpo select{background:#fff}
+.sim-corpo input:focus,.sim-corpo select:focus{border-color:#7a9483;box-shadow:0 0 0 4px #7a948322}
+.grupo{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.grupo .rotulo{width:100%;font-weight:600;font-size:.92rem}
+.sim-corpo .opcao{display:flex;flex-direction:row;align-items:center;gap:8px;font-weight:500;border:1.5px solid var(--linha);border-radius:999px;padding:9px 16px;cursor:pointer;background:#fff}
+.sim-corpo .opcao input{width:auto;margin:0;accent-color:#5f7d6b}
+.botoes{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:8px}
+.botoes .btn{margin:0}
+.erro{margin:0;color:#a14a3a;font-weight:600}
+.titulo-res{font:400 1.45rem/1.2 "Fraunces",Georgia,serif;margin:0 0 16px}
+
+/* Resultado */
+.aviso-validacao,.aviso-revisao{border-radius:16px;padding:18px 20px;margin-bottom:18px;line-height:1.55}
+.aviso-validacao{background:#e6ede8;color:#2f3f35}
+.aviso-validacao .btn{display:flex;width:max-content;max-width:100%;margin-top:14px;white-space:normal}
+.aviso-revisao{background:#f6ede1;color:#6b4c2c;border:1px dashed #b9895a}
+.perfil-res{margin:0 0 16px;color:#555049}
+.cnpj{background:#fff;border:1px solid var(--linha);border-radius:16px;padding:16px 18px;margin-bottom:16px}.cnpj p{margin:6px 0 10px}
+.nota-suc{background:#fff;border-left:3px solid #b9895a;padding:10px 14px;margin:0 0 16px;color:#555049;font-size:.95rem}
+.cenarios{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.cenario{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:20px}
+.cenario.fora{opacity:.6}
+.cenario h4{font:400 1.15rem/1.25 "Fraunces",Georgia,serif;margin:0 0 4px}
+.cenario .resumo{margin:0 0 12px;color:var(--suave);font-size:.9rem}
+.cenario ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.cenario li{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;border-top:1px dashed var(--linha);padding-top:10px;font-size:.93rem}
+.cenario li small{display:block;color:var(--suave);font-size:.8rem;line-height:1.35}
+.cenario .dir{display:grid;justify-items:end;gap:4px;text-align:right}
+.valor{font-weight:700;white-space:nowrap}
+.chip{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.02em;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.chip-ok{background:#e6ede8;color:#3f5a4b}.chip-aviso{background:#f6ede1;color:#8a6234}.chip-neutro{background:#efe8dd;color:#555049}.chip-pendente{background:#f3f0eb;color:#8a847b;border:1px solid #e8dfd3}
+.total{display:flex;justify-content:space-between;gap:10px;margin-top:12px;padding-top:12px;border-top:1px solid var(--linha)}
+.total.sec{margin-top:4px;padding-top:4px;border-top:0;color:#555049;font-size:.92rem}
+.falta{margin:10px 0 0;font-size:.82rem;color:#8a6234}
+.grafico{background:#fff;border:1px solid var(--linha);border-radius:18px;padding:20px;margin-top:16px;display:grid;gap:10px}
+.barra{display:grid;grid-template-columns:minmax(140px,1.2fr) 2fr auto;gap:12px;align-items:center;font-size:.88rem}
+.trilho{height:12px;border-radius:999px;background:#f3f0eb;overflow:hidden}.trilho span{display:block;height:100%;background:#7a9483;border-radius:999px}
+.barra .v{font-weight:700;white-space:nowrap}
+@media(max-width:560px){.barra{grid-template-columns:1fr auto}.barra .trilho{grid-column:1/-1;grid-row:2}}
+.fund{margin-top:16px;background:#fff;border:1px solid var(--linha);border-radius:16px;padding:14px 18px}
+.fund summary{cursor:pointer;font-weight:600}.fund ul{padding-left:18px;display:grid;gap:12px;margin:12px 0 0}.fund .conferir{color:#8a6234}
+.nota-legal{font-size:.85rem;color:var(--suave);margin:18px 0 0}
+
+/* O que muda */
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.tres article{background:#fffdf9;border:1px solid var(--linha);border-radius:var(--r);padding:24px}
+.tres .num{font:300 2rem "Fraunces",Georgia,serif;color:#b9a98f}.tres h3{font-size:1.2rem;margin:6px 0 8px}.tres p{margin:0;color:#555049}
+
+/* Página da seção */
+.ferr-grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.ferr-card{display:block;text-decoration:none;color:inherit}
+.ferr-card .tag{display:inline-block;margin-bottom:12px}
+.ferr-card.breve{cursor:default;opacity:.75}.ferr-card.breve:hover{transform:none;box-shadow:none}
