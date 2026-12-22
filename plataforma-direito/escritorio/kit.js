@@ -78,7 +78,7 @@
     st.textContent = "Pedindo permissão ao Google…";
     try {
       const link = await Drive.salvar(["Escritório", "Clientes", m.cliPasta, m.pasta], m.arqs, (i, t) => (st.textContent = `Enviando ao Drive… ${i} de ${t}`));
-      (m.c.hist ||= []).unshift({ em: new Date().toISOString(), o: `Kit de protocolo salvo no Drive (${docs.length} documento(s))` }); m.c.drive = link; salvarCrm();
+      (m.c.hist ||= []).unshift({ em: new Date().toISOString(), o: `Kit de protocolo salvo no Drive (${docs.length} documento(s))` }); m.c.driveKit = link; m.c.drive ||= link; salvarCrm();
       st.innerHTML = `✅ Salvo no Drive em <b>Escritório › Clientes › ${esc(m.cliPasta)} › ${esc(m.pasta)}</b>. <a href="${esc(link)}" target="_blank" rel="noopener">Abrir a pasta</a>${pje(m.tr)}`;
     } catch (er) { st.textContent = "Não foi possível salvar no Drive: " + er.message; }
   });

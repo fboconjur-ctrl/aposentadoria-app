@@ -111,6 +111,11 @@
     </div>
     <div class="dossie">
       <div class="panel wide" id="fi-portal"><div class="fi-tit"><h2>🔗 Área do cliente</h2><span class="small muted">o que o cliente vê no site</span></div><div id="fi-portal-corpo"></div></div>
+      <div class="panel wide" id="fi-dv"><div class="fi-tit"><h2>📁 Documentos no Drive</h2><span class="small muted" id="fi-dv-qtd"></span></div>
+        <div class="as-linha"><a class="btn" id="fi-dv-abrir" target="_blank" rel="noopener" hidden>Abrir a pasta</a><button class="linkish small" type="button" id="fi-dv-trocar" hidden>trocar pasta</button></div>
+        <div id="fi-dv-lista"></div>
+        <form id="fi-dv-form" class="as-linha" hidden><input id="fi-dv-url" class="search" type="url" aria-label="Link da pasta do Drive" placeholder="Link da pasta do cliente no Drive" required><button class="back">Ligar pasta</button></form>
+        <p class="small" id="fi-dv-msg" role="status"></p></div>
       <div class="panel wide" id="fi-dp" hidden><div class="fi-tit"><h2>📎 Documentos enviados pelo cliente</h2><span class="small muted" id="fi-dp-prazo"></span></div>
         <ul class="list" id="fi-dp-lista"></ul>
         <div class="as-linha"><button class="btn" type="button" id="fi-dp-zip">📂 Baixar todos organizados</button><button class="back" type="button" id="fi-dp-ok">✅ Já baixei — apagar do servidor</button><button class="linkish small" type="button" id="fi-dp-recusar" style="color:#b42318">Recusar pedido e apagar documentos</button></div>
@@ -702,6 +707,7 @@
 <script src="automacoes.js"></script>
 <script src="novocaso.js"></script>
 <script src="docspedido.js"></script>
+<script src="drive-ficha.js"></script>
 <script src="recibos.js"></script>
 <script src="proposta.js"></script>
 <script src="portal.js"></script>
